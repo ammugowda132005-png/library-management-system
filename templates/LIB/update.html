@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 style="color: blueviolet;">Add Student's Library Details</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Student Name</label>
+    <input type="text" name="Student_Name" placeholder="Enter the Students Name" value="{{lib.Student_Name}}"><br><br>
+
+    <label>Enrollment</label>
+    <input type="number" name="Enrollment" placeholder="Enter the Students Enrollment" value="{{lib.Enrollment}}"><br><br>
+
+    <label>Book_Name</label>
+    <input type="text" name="Book_Name" placeholder="Enter the Book Name" value="{{lib.Book_Name}}"><br><br>
+
+    <label>Author</label>
+    <input type="text" name="Author" placeholder="Enter the Author" value="{{lib.Author}}"><br><br>
+
+    <label>Issued_Date</label>
+    <input type="date" name="Issued_Date" placeholder="Enter the Issued Date" value="{{lib.Issued_Date}}"><br><br>
+
+    <label>Expiry_Date</label>
+    <input type="date" name="Expiry_Date" placeholder="Enter the Expiry Date" value="{{lib.Expiry_Date}}"><br><br>
+
+    <label>Fine</label>
+    <input type="text" name="Fine" placeholder="Enter the Fine" value="{{lib.Fine}}"><br><br>
+
+    <button type="submit">Update Student Details</button>
+</form>
+<style>
+        body{
+            text-align: center;
+           
+        }
+
+    </style>
+
+{% endblock %}
